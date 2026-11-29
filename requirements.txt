@@ -1,0 +1,19 @@
+# PawPal+ project requirements
+#
+# Python: 3.10 or newer
+#
+# Classes:
+# - pawpal_system.py: Owner, Pet, Task, Scheduler, Recurrence,
+#   TaskOccurrence, and TaskConflict
+# - app.py: Streamlit interface; initialize_state() and main()
+# - main.py: backend demonstration; main()
+#
+# The backend uses Python's standard-library dataclasses, datetime, and enum.
+# They are included with Python and do not need to be installed separately.
+#
+# Runtime interface dependency:
+streamlit>=1.40,<2
+google-genai>=1.0,<2
+
+# Test dependency (run with: python -m pytest -q):
+pytest>=8,<9
